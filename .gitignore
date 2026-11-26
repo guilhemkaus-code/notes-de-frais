@@ -1,0 +1,12 @@
+node_modules
+dist
+dev-dist
+public/tesseract
+*.local
+public/pdfjs
+samples
+samples-out
+*.tsbuildinfo
+parcours/
+corpus/
+livraison/

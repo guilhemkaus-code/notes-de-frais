@@ -1,0 +1,14 @@
+Notes de frais 2026 — Compagnie du Petit Théâtre
+Préparé le 26.11.2026
+
+Registre 2026.xlsx
+  Informations   : conventions (numérotation, conversion des devises, TVA)
+  Pièces         : une ligne par justificatif, numéro de pièce, montant CHF, relevé et date de paiement
+  Récapitulatif  : totaux par catégorie, par projet et par membre (formules liées à « Pièces »)
+  Relevés        : remboursements versés aux membres (IBAN, date, référence du virement)
+  Contrôles      : vérifications faites avant l’envoi
+
+Pièces/   : 6 justificatifs, nommés « numéro de pièce_date_catégorie_fournisseur_montant »
+Relevés/  : 2 relevés de remboursement signables (PDF)
+
+Total des dépenses 2026 : CHF 578.16

@@ -1,0 +1,61 @@
+NOTES DE FRAIS
+==============
+
+Une petite appli pour gérer les notes de frais d'une association ou d'une compagnie :
+on glisse les tickets et factures, elle lit les montants, range les justificatifs dans
+un dossier, prépare les relevés de remboursement et le dossier pour le comptable.
+
+Rien à installer, pas besoin d'internet. Fonctionne sur Windows 10 ou 11.
+
+
+1. DÉCOMPRESSER
+---------------
+   a. Clic droit sur « Notes de frais.zip » > Propriétés > cocher « Débloquer » (en bas) > OK.
+      (Ça évite que Windows pose des questions au démarrage.)
+   b. Clic droit sur « Notes de frais.zip » > « Extraire tout… » > « Extraire ».
+
+   Ne pas lancer l'appli directement depuis le .zip : il faut d'abord l'extraire.
+
+
+2. OUVRIR
+---------
+   Dans le dossier extrait, double-cliquer sur « Ouvrir Notes de frais ».
+   L'appli s'ouvre dans sa propre fenêtre (avec Microsoft Edge).
+
+   Si Windows affiche quand même un avertissement :
+   - « Windows a protégé votre ordinateur » : cliquer sur « Informations complémentaires »
+     puis « Exécuter quand même » ;
+   - « Voulez-vous exécuter ce fichier ? » : cliquer sur « Exécuter ».
+
+   Pratique : clic droit sur « Ouvrir Notes de frais » > « Envoyer vers » >
+   « Bureau (créer un raccourci) ».
+
+
+3. PREMIERS PAS
+---------------
+   Dans « Réglages » :
+   - le nom de la compagnie et son IBAN ;
+   - les membres (avec leur IBAN) et les projets ;
+   - « Choisir le dossier » : l'endroit où l'appli range les justificatifs, les relevés,
+     les registres Excel et les sauvegardes (par exemple un dossier « Compta » dans Documents).
+
+   Ensuite, glisser les tickets et factures dans la « Boîte de réception ».
+
+
+CONFIDENTIALITÉ
+---------------
+   Tout reste sur cet ordinateur : rien n'est envoyé ni stocké sur internet.
+   La seule connexion (facultative) télécharge la liste publique des taux de change de
+   l'année ; elle ne contient aucune donnée de la compagnie et se coupe dans
+   Réglages > Taux de change.
+
+
+À SAVOIR
+--------
+   - Les données sont gardées dans le navigateur Edge de cet ordinateur : toujours ouvrir
+     l'appli avec « Ouvrir Notes de frais », et ne pas effacer les données de navigation
+     d'Edge (« cookies et données de site ») sans avoir fait une sauvegarde.
+   - Une sauvegarde automatique est écrite chaque jour dans le dossier choisi
+     (sous-dossier « _Sauvegardes »). En copier une de temps en temps sur une clé USB.
+   - Pour la mettre sur un autre ordinateur : Réglages > Télécharger une sauvegarde,
+     puis Réglages > Restaurer une sauvegarde sur l'autre ordinateur.

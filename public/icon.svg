@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1f5fa8"/>
+  <path d="M150 110h170l60 60v232a20 20 0 0 1-20 20H150a20 20 0 0 1-20-20V130a20 20 0 0 1 20-20z" fill="#ffffff"/>
+  <path d="M320 110v60h60" fill="#d4e1f2"/>
+  <rect x="170" y="210" width="170" height="16" rx="8" fill="#1f5fa8"/>
+  <rect x="170" y="252" width="130" height="16" rx="8" fill="#1f5fa8" opacity=".6"/>
+  <rect x="170" y="294" width="150" height="16" rx="8" fill="#1f5fa8" opacity=".6"/>
+  <text x="340" y="390" font-family="Georgia, serif" font-size="70" font-weight="700" text-anchor="end" fill="#1f5fa8">CHF</text>
+</svg>
